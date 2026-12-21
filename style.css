@@ -1,0 +1,245 @@
+*{
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+    word-break: keep-all;
+}
+section {
+    background-color: rgb(218, 218, 218);
+}
+
+.box{
+    width: 11vw;
+    height: 32vh;
+    background-color: black;
+    margin-top: 0vw;
+    position: absolute;
+}
+
+.rbox{
+    width: 23vw;
+    height: 60vh;
+    background-color: black;
+    left:15vw;
+    position: absolute;
+}
+
+.rrbox{
+    width: 10vw;
+    height: 15vh;
+    background-color: black;
+    left: 42vw;
+    position: absolute;
+}
+
+.rrrbox{
+    width: 9vw;
+    height: 30vh;
+    background-color: black;
+    left: 52vw;
+    position: absolute;
+}
+
+.rrrrbox{
+    width: 9vw;
+    height: 53vh;
+    background-color: black;
+    left: 61vw;
+    margin-top: 15vh;
+    position: absolute;
+}
+
+.rrrrrbox{
+    width: 11vw;
+    height: 3vh;
+    background-color: black;
+    left: 67vw;
+    margin-top: 0vh;
+    position: absolute;
+}
+
+.rrrrrrbox{
+    width: 15vw;
+    height: 13vh;
+    background-color: black;
+    right: 0vw;
+    margin-top: 0vh;
+    position: absolute;
+}
+
+.rrrrrrrbox{
+    width: 9vw;
+    height: 53vh;
+    background-color: black;
+    left: 61vw;
+    margin-top: 15vh;
+    position: absolute;
+}
+
+.rrrrrrrrbox{
+    width: 15vw;
+    height: 40vh;
+    background-color: black;
+    right: 0vw;
+    margin-top: 25vh;
+    position: absolute;
+}
+
+.rrrrrrrrrbox{
+    width: 15vw;
+    height: 5vh;
+    background-color: black;
+    right: 0vw;
+    bottom: 5vh;
+    position: absolute;
+}
+
+.rrrrrrrrrrbox{
+    width: 5vw;
+    height: 27vh;
+    background-color: black;
+    left: 56vw;
+    bottom: 15vh;
+    position: absolute;
+}
+
+.rrrrrrrrrrrbox{
+    width: 9vw;
+    height: 1vh;
+    background-color: black;
+    right: 23vw;
+    bottom: 0vh;
+    position: absolute;
+}
+
+.rrrrrrrrrrrrbox{
+    width: 9vw;
+    height: 1vh;
+    background-color: black;
+    right: 43vw;
+    bottom: 0vh;
+    position: absolute;
+}
+
+.rrrrrrrrrrrrrbox{
+    width: 23vw;
+    height: 1vh;
+    background-color: black;
+    right: 55vw;
+    bottom: 0vh;
+    position: absolute;
+}
+
+.rrrrrrrrrrrrrrbox{
+    width: 11vw;
+    height: 13vh;
+    background-color: black;
+    right: 67vw;
+    bottom: 3vh;
+    position: absolute;
+}
+
+.rrrrrrrrrrrrrrrbox{
+    width: 20vw;
+    height: 11vh;
+    background-color: black;
+    bottom: 0vh;
+    position: absolute;
+}
+
+.rrrrrrrrrrrrrrrrbox{
+    width: 2vw;
+    height: 30vh;
+    background-color: black;
+    bottom: 30vh;
+    position: absolute;
+}
+
+.rrrrrrrrrrrrrrrrrbox{
+    width: 6vw;
+    height: 11vh;
+    background-color: black;
+    border-radius: 50%;
+    bottom: 13vh;
+    left: 7vw;
+    position: absolute;
+}
+
+.rrrrrrrrrrrrrrrrrrbox{
+    width: 4vw;
+    height: 8vh;
+    background-color: black;
+    border-radius: 50%;
+    bottom: 19vh;
+    right: 32vw;
+    position: absolute;
+}
+
+.rrrrrrrrrrrrrrrrrrrbox{
+    width: 4vw;
+    height: 8vh;
+    background-color: black;
+    border-radius: 50%;
+    bottom: 19vh;
+    right: 32vw;
+    position: absolute;
+}
+
+.rrrrrrrrrrrrrrrrrrrrrbox{
+    width: 9vw;
+    height: 13vh;
+    background-color: black;
+    border-radius: 50%;
+    bottom: 49vh;
+    right: 42vw;
+    position: absolute;
+}
+
+.rrrrrrrrrrrrrrrrrrrrbox{
+    width: 5vw;
+    height: 10vh;
+    background-color: black;
+    border-radius: 50%;
+    bottom: 55vh;
+    right: 40vw;
+    position: absolute;
+}
+
+.rrrrrrrrrrrrrrrrrrrrrrbox{
+    width: 4vw;
+    height: 8vh;
+    background-color: black;
+    border-radius: 50%;
+    top: 19vh;
+    left: 45vw;
+    position: absolute;
+}
+
+.rrrrrrrrrrrrrrrrrrrrrrrbox{
+    width: 8vw;
+    height: 8vh;
+    background-color: black;
+    border: 1px solid white;
+    top: 3vh;
+    left: 17vw;
+    position: absolute;
+}
+.rrrrrrrrrrrrrrrrrrrrrrrrbox{
+    width: 8vw;
+    height: 8vh;
+    background-color: black;
+    border: 1px solid white;
+    top: 3vh;
+    left: 28vw;
+    position: absolute;
+}
+
+.rrrrrrrrrrrrrrrrrrrrrrrrrrbox{
+    width: 19vw;
+    height:26vh;
+    background-color: black;
+    border: 1px solid white;
+    top: 30vh;
+    left: 17vw;
+    position: absolute;
+}
